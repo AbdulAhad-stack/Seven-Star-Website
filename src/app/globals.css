@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #000000;
+  --color-foreground: #f4ecd8;
+  --color-card: #0c0a05;
+  --color-primary: #d4af37;
+  --color-primary-foreground: #000000;
+  --color-muted-foreground: #bdb39a;
+  --color-border: #3a3014;
+  --color-ring: #f3d98b;
+}
+
+* { border-color: var(--color-border); }
+html { scroll-behavior: smooth; }
+body { background: var(--color-background); color: var(--color-foreground); font-family: "Segoe UI", system-ui, sans-serif; }
+section, section [id] { scroll-margin-top: 5rem; }
+@media (min-width: 1280px) { section, section [id] { scroll-margin-top: 6rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
