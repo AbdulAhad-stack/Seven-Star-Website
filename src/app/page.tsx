@@ -3,7 +3,8 @@ import Link from "next/link";
 import logoLarge from "@/assets/logo-large.webp";
 import { HeroFire } from "@/components/features/hero-fire/hero-fire";
 import { Button } from "@/components/ui/button";
-
+import { PageSection } from "@/components/shared/page-section";
+import { heroImage, services } from "@/data/content";
 import { sectionSpacing } from "@/lib/utils";
 
 
@@ -28,9 +29,9 @@ export default function Page() {
         {["50 MT LPG storage", "24 authorised distributors", "Registered in 2016", "OGRA listed"].map((t) => <li key={t} className="bg-card px-2 py-4 text-primary">{t}</li>)}
       </ul>
       <div className="px-5 pt-10 md:px-[5%] md:pt-20">
-
+        <Image src={heroImage} alt="Seven Star LPG plant in Bhimber" placeholder="blur" sizes="90vw" className="mx-auto h-auto w-full max-w-6xl rounded-2xl border" />
       </div>
-
+      <PageSection title="Homes and businesses" cards={services} />
     </>
   );
 }

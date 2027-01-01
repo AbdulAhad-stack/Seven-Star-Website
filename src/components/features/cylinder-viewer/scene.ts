@@ -52,7 +52,7 @@ export function createViewer(canvas: HTMLCanvasElement): Viewer {
   c.font = 'bold 118px "Arial Narrow", Arial, sans-serif';
   c.textAlign = "center";
   c.textBaseline = "middle";
-  c.fillText("SOOPERSPARK", 512, 84, 990);
+  c.fillText("SEVEN STAR", 512, 84, 990);
   const map = new THREE.CanvasTexture(label);
   map.colorSpace = THREE.SRGBColorSpace;
   // unlit so the gold lettering stays bright from every angle

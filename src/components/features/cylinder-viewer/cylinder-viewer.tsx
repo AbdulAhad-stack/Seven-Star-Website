@@ -52,7 +52,7 @@ function ViewerPanel() {
     <div className="mt-8 grid gap-6 rounded-2xl md:border md:p-6 lg:grid-cols-[1.3fr_.7fr]">
       <div className="h-[320px] rounded-xl bg-[radial-gradient(ellipse_at_center,#4a3d18_0%,#000_70%)] md:h-[480px]">
         {failed
-          ? <Image src={cylinder} alt="Black Sooper Spark LPG cylinder" className="mx-auto h-full w-auto object-contain" />
+          ? <Image src={cylinder} alt="Seven Star LPG cylinder" className="mx-auto h-full w-auto object-contain" />
           : <canvas ref={canvas} aria-label="Rotatable 3D model of an LPG cylinder" className="size-full cursor-grab touch-pan-y" />}
       </div>
       <div className="flex flex-col justify-center gap-4">

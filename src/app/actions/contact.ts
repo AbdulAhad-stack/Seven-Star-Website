@@ -4,7 +4,7 @@ import { z } from "zod";
 import { contactSchema, type ContactState } from "@/lib/contact-schema";
 import { logError } from "@/lib/logger";
 
-const failed: ContactState = { ok: false, message: "We couldn’t send your message. Please email info@sooperspark.com." };
+const failed: ContactState = { ok: false, message: "We couldn’t send your message. Please email info@sevenstar.com.pk." };
 
 export async function sendInquiry(form: FormData): Promise<ContactState> {
   // hidden field: people leave it empty, spam bots fill it
@@ -24,8 +24,8 @@ export async function sendInquiry(form: FormData): Promise<ContactState> {
   const { name, email, phone, message } = parsed.data;
   try {
     const { error } = await new Resend(key).emails.send({
-      from: process.env.CONTACT_FROM || "Sooper Spark <onboarding@resend.dev>",
-      to: process.env.CONTACT_TO || "info@sooperspark.com",
+      from: process.env.CONTACT_FROM || "Seven Star LPG <onboarding@resend.dev>",
+      to: process.env.CONTACT_TO || "info@sevenstar.com.pk",
       replyTo: email,
       subject: `Website inquiry from ${name}`,
       text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\n${message}`,

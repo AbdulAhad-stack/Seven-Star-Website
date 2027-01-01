@@ -1,6 +1,5 @@
-
 {
-  "name": "sooper-spark",
+  "name": "seven-star-website",
   "private": true,
   "scripts": {
     "dev": "next dev",
