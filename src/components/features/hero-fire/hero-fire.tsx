@@ -21,6 +21,6 @@ export function HeroFire() {
   }, []);
   return (
     <video ref={ref} src="/fire.mp4" poster="/fire-poster.webp" onError={() => logError("Hero fire", "fire.mp4 failed to load")} muted loop playsInline preload="metadata" aria-label="Burning gas flame"
-      className="mx-auto h-56 w-auto mix-blend-screen md:h-[500px]" />
+      className="h-64 w-auto mix-blend-screen md:h-[400px]" />
   );
 }
